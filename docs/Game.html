@@ -77,6 +77,16 @@
       -webkit-overflow-scrolling: touch
     }
 
+    .html, body {
+      min-height: 100%;
+      height: auto;
+    }
+
+    .body {
+      min-height: 100vh;
+      background-color: #212529;
+    }
+
     .btn-bd-primary {
       --bd-violet-bg: #712cf9;
       --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
@@ -164,12 +174,25 @@
       font-size: 1.5rem;
       font-weight: bold;
     }
+    .board {
+      display: grid;
+      grid-template-columns: repeat(8, 60px);
+      grid-template-rows: repeat(8, 60px);
+      gap: 5px;
+      justify-content: center;
+      padding: 15px;
+      background: #343a40;
+      border-radius: 15px;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+    }
   </style>
 </head>
 
-<body class="d-flex h-100 text-center text-bg-dark">
+<body class="d-flex flex-column text-center text-bg-dark">
 
-  <div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
+  <div class="cover-container d-flex w-100 min-vh-100 p-3 mx-auto flex-column">
     <header class="mb-auto">
       <div>
         <h3 class="float-md-start mb-0">J. Chris Marek</h3>
