@@ -102,42 +102,41 @@
       display: block !important
     }
     .capstone-content {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 15px;
-      max-width: 1200px;
-      margin: 10px auto;
-      padding: 0 5px;
+        max-width: 1200px;
+        margin: 10px auto;
+        padding: 0 5px;
+        text-align: left;
     }
 
     .capstone-text {
-      flex: 1;
-      text-align: left;
-      margin: 0;
+        text-align: left;
     }
 
     .capstone-image {
-      width: 260px;
-      max-width: 30%;
-      height: auto;
-      object-fit: contain;
-      margin-top: -15px;
-      margin-right: -10px;
+        float: right;
+        width: 260px;
+        max-width: 30%;
+        height: auto;
+        object-fit: contain;
+        margin: -15px -10px 15px 20px;
     }
+
     @media (max-width: 768px) {
-      .capstone-content {
-        flex-direction: column;
-      }
+        .capstone-image {
+            float: none;
+            display: block;
+            width: 250px;
+            max-width: 80%;
+            margin: 10px auto 20px;
+        }
 
-      .capstone-image {
-        max-width: 80%;
-        width: 250px;
-      }
+        .capstone-content {
+            text-align: center;
+        }
 
-      .capstone-text {
-        text-align: center;
-      }
+        .capstone-text {
+            text-align: center;
+        }
     }
   </style>
 </head>
